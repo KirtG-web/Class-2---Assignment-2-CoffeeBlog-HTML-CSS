@@ -1,0 +1,112 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+.blog-section,
+.workshops {
+    width: 450px;
+    margin: 40px auto 0 auto; 
+    text-align: left;
+}
+
+.blog-section h6 {
+    font-size: 16px;
+    margin-left: 10px; 
+    margin-bottom: 0;
+    margin-top: -30px;
+}
+
+.blog-section p {
+    font-size: 15px;
+    line-height: 1.8; 
+    margin-left: 0;  
+    margin-bottom: 8px; /
+}
+
+/* Read More Button spacing */
+.btn-more {
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-size: 14px;
+    text-transform: uppercase;
+    display: inline-block;
+    margin-top: -8px;  
+    margin-bottom: 30px; 
+}
+
+.blog-section img {
+    display: block;
+    width: 100%;
+    margin-top: 0;
+}
+
+.workshops h5 {
+    font-size: 20px;
+    margin-left: 15px; 
+    margin-top: -30px;  
+    margin-bottom: 0;
+}
+
+
+.workshop-item {
+    margin-left: 0;
+    margin-bottom: 0; 
+}
+
+
+.workshop-item h6 {
+    font-size: 16px;
+    margin: 15px; 
+}
+
+
+.workshop-item p {
+    font-size: 15px;
+    margin: 15px 0 5px 0; 
+}
+
+
+.btn-info {
+    background-color: #8B4513; /* Brown */
+    color: white;
+    padding: 10px 20px;
+    font-size: 14px;
+    text-transform: uppercase;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 0px;  
+    margin-bottom: 0; /
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px 0 40px 0;
+    width: 580px;
+    margin: 0 auto;
+}
+
+footer h3 {
+    margin: 0 0 10px 0;
+    color: white;
+}
+
+.footer-more {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 0;
+}
+
+.footer-more h6 {
+    font-weight: normal;
+    margin: 0;
+    padding: 0;
+    color: #c7c7c7;
+}
